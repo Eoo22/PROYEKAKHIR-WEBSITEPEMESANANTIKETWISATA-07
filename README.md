@@ -28,7 +28,6 @@ Platform ini memfasilitasi transaksi tiket wisata secara terpadu mulai dari penc
    - Validasi kapasitas/kuota harian per destinasi sebelum transaksi diproses.
    - Proteksi CSRF, Prepared Statements (SQL Injection prevention), HTML Escaping (XSS prevention), dan pembatasan status akun nonaktif (`active` middleware).
 
----
 
 ## 🛠️ Tech Stack & Requirements
 
