@@ -4,7 +4,6 @@ WisataKita adalah platform pemesanan tiket wisata berbasis web yang modern, aman
 
 Platform ini memfasilitasi transaksi tiket wisata secara terpadu mulai dari pencarian destinasi, pemilihan tanggal & kuota pengunjung, perhitungan harga server-side, sistem pembayaran manual berbasis verifikasi bukti transfer, penerbitan tiket digital dengan enkripsi tanda tangan QR Code, hingga validasi tiket di lokasi oleh petugas.
 
----
 
 ## 🚀 Fitur Unggulan
 
